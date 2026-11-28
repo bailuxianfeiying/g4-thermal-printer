@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# 程序运行产出
+printed/
+*.log
+
+# 测试样本
+t.pdf
+demo.pdf
+*.idsig
+
+# ---- Android 改造侧：以下一律不进仓库 ----
+# 构建中间产物（反编译出的 smali、回汇编的 dex、对齐/未签名包）
+android/work/
+smali*/
+outdex/
+# APK（原版与改造版都含商业代码，且单文件超 GitHub 100MB 限制）
+*.apk
+# 签名密钥
+*.jks
+*.keystore
+# 蓝牙抓包与真机日志（含设备 MAC / SN）
+*.cfa
+*.btsnoop
+*.pcap
+dump_*.txt
+paperang_note.txt
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+.DS_Store
